@@ -1,4 +1,4 @@
-const SITE_URL = "https://bhavishyasingla.in";
+const SITE_URL = "https://bhavishyasingla.com";
 const SITE_NAME = "Bhavishya Singla";
 const DEFAULT_IMAGE = `${SITE_URL}/images/preview1.webp`;
 

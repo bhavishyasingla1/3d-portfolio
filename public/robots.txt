@@ -1,5 +1,5 @@
 # Robots.txt for Bhavishya Singla Portfolio
-# https://bhavishyasingla.in/
+# https://bhavishyasingla.com/
 
 User-agent: *
 Allow: /
@@ -61,7 +61,7 @@ Disallow: /src/
 Disallow: /scripts/
 
 # Sitemap
-Sitemap: https://bhavishyasingla.in/sitemap.xml
+Sitemap: https://bhavishyasingla.com/sitemap.xml
 
 # LLMs
-# See https://bhavishyasingla.in/llms.txt for LLM-friendly content
+# See https://bhavishyasingla.com/llms.txt for LLM-friendly content
